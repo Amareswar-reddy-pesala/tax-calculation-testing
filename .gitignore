@@ -1,0 +1,14 @@
+# Ignore Python cache and environment
+__pycache__/
+*.pyc
+.venv/
+.env
+
+config/client_secrets2.json
+config/client_secrets.json
+
+# Ignore specific files
+secrets.json
+config.yml
+notes.txt
+token.json
